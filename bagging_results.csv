@@ -1,0 +1,16 @@
+Dataset,Best Params,Validation Accuracy,Test Accuracy,Test F1 Score
+c300_d100,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 50, 'max_samples': 0.5, 'max_features': 0.7}",0.735,0.765,0.7513227513227513
+c300_d1000,"{'criterion': 'entropy', 'max_depth': 5, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.7}",0.865,0.83,0.8331697742885181
+c300_d5000,"{'criterion': 'entropy', 'max_depth': 10, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.5}",0.901,0.9265,0.9294828744123573
+c500_d100,"{'criterion': 'entropy', 'max_depth': 5, 'n_estimators': 50, 'max_samples': 0.7, 'max_features': 0.7}",0.835,0.835,0.8390243902439024
+c500_d1000,"{'criterion': 'entropy', 'max_depth': 10, 'n_estimators': 50, 'max_samples': 0.7, 'max_features': 0.5}",0.9,0.9005,0.9009457441513191
+c500_d5000,"{'criterion': 'gini', 'max_depth': 10, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.5}",0.9356,0.9469,0.9481597188323734
+c1000_d100,"{'criterion': 'entropy', 'max_depth': None, 'n_estimators': 25, 'max_samples': 0.5, 'max_features': 0.5}",0.92,0.915,0.916256157635468
+c1000_d1000,"{'criterion': 'entropy', 'max_depth': None, 'n_estimators': 50, 'max_samples': 0.5, 'max_features': 0.5}",0.9755,0.968,0.9682854311199207
+c1000_d5000,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.5}",0.9847,0.9885,0.9884988498849885
+c1500_d100,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.5}",0.995,1.0,1.0
+c1500_d1000,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 50, 'max_samples': 1.0, 'max_features': 0.5}",0.998,0.9965,0.9964947421131698
+c1500_d5000,"{'criterion': 'gini', 'max_depth': 10, 'n_estimators': 50, 'max_samples': 0.7, 'max_features': 0.5}",0.998,0.9979,0.9979018883005295
+c1800_d100,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 10, 'max_samples': 0.7, 'max_features': 1.0}",1.0,0.965,0.9655172413793104
+c1800_d1000,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 25, 'max_samples': 0.7, 'max_features': 0.5}",0.999,0.9995,0.9995002498750625
+c1800_d5000,"{'criterion': 'gini', 'max_depth': None, 'n_estimators': 50, 'max_samples': 0.5, 'max_features': 0.5}",1.0,0.9999,0.9999000099990001

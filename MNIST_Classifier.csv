@@ -1,0 +1,2 @@
+,DecisionTree,Bagging,RandomForest,GradientBoosting
+MNIST Dataset,0.8869,0.9551,0.968,0.9458

@@ -1,0 +1,16 @@
+Dataset,Best Params,Validation Accuracy,Test Accuracy,Test F1 Score
+c300_d100,"{'n_estimators': 100, 'criterion': 'entropy', 'max_depth': None, 'max_features': None}",0.72,0.79,0.7941176470588235
+c300_d1000,"{'n_estimators': 100, 'criterion': 'gini', 'max_depth': 10, 'max_features': None}",0.891,0.872,0.8748778103616813
+c300_d5000,"{'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': None}",0.9012,0.9208,0.9251276233692569
+c500_d100,"{'n_estimators': 100, 'criterion': 'entropy', 'max_depth': None, 'max_features': 'sqrt'}",0.85,0.835,0.8341708542713567
+c500_d1000,"{'n_estimators': 100, 'criterion': 'entropy', 'max_depth': None, 'max_features': 'sqrt'}",0.9195,0.935,0.934934934934935
+c500_d5000,"{'n_estimators': 100, 'criterion': 'entropy', 'max_depth': 10, 'max_features': 'log2'}",0.943,0.9536,0.9542496549004141
+c1000_d100,"{'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': 'log2'}",0.97,0.975,0.9748743718592965
+c1000_d1000,"{'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt'}",0.994,0.9875,0.9875187219171243
+c1000_d5000,"{'n_estimators': 100, 'criterion': 'entropy', 'max_depth': None, 'max_features': 'log2'}",0.9955,0.996,0.996
+c1500_d100,"{'n_estimators': 50, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt'}",1.0,1.0,1.0
+c1500_d1000,"{'n_estimators': 50, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt'}",1.0,0.9995,0.9994997498749375
+c1500_d5000,"{'n_estimators': 100, 'criterion': 'gini', 'max_depth': None, 'max_features': 'log2'}",1.0,1.0,1.0
+c1800_d100,"{'n_estimators': 10, 'criterion': 'entropy', 'max_depth': None, 'max_features': None}",1.0,0.97,0.97
+c1800_d1000,"{'n_estimators': 50, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt'}",1.0,1.0,1.0
+c1800_d5000,"{'n_estimators': 50, 'criterion': 'gini', 'max_depth': 10, 'max_features': 'sqrt'}",1.0,0.9999,0.9999000099990001

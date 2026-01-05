@@ -1,0 +1,16 @@
+Dataset,Best Params,Validation Accuracy,Test Accuracy,Test F1 Score
+c300_d100,"{'learning_rate': 0.05, 'n_estimators': 150, 'max_depth': 3}",0.725,0.845,0.848780487804878
+c300_d1000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 5}",0.9685,0.9915,0.991571641051066
+c300_d5000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 5}",0.9968,0.9989,0.9989012086704625
+c500_d100,"{'learning_rate': 0.05, 'n_estimators': 150, 'max_depth': 3}",0.785,0.875,0.8803827751196173
+c500_d1000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 5}",0.979,0.9935,0.9935355544505221
+c500_d5000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 5}",0.9985,0.9995,0.9995002498750625
+c1000_d100,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 3}",0.92,0.955,0.9547738693467337
+c1000_d1000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 3}",0.994,0.9955,0.9955156950672646
+c1000_d5000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 5}",1.0,0.9999,0.9999000099990001
+c1500_d100,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 3}",0.98,1.0,1.0
+c1500_d1000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 3}",0.999,1.0,1.0
+c1500_d5000,"{'learning_rate': 0.1, 'n_estimators': 150, 'max_depth': 3}",1.0,1.0,1.0
+c1800_d100,"{'learning_rate': 0.05, 'n_estimators': 50, 'max_depth': 3}",1.0,0.985,0.9850746268656716
+c1800_d1000,"{'learning_rate': 0.05, 'n_estimators': 100, 'max_depth': 3}",1.0,0.998,0.998003992015968
+c1800_d5000,"{'learning_rate': 0.1, 'n_estimators': 100, 'max_depth': 3}",1.0,0.9999,0.9999000099990001
